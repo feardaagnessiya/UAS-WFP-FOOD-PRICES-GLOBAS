@@ -204,7 +204,7 @@ PROJECT_WFP_FOOD_PRICES_GLOBAL/
 
 ## 👩‍💻 Author
 
-**Fearda Agnesia Putri Dardiri**
+**Fearda Agnesia Putri Dardiri** : **25051204332**
 
 **Izaz Tsany Rismawan**
 
@@ -212,7 +212,8 @@ PROJECT_WFP_FOOD_PRICES_GLOBAL/
 
 Teknik Informatika | Universitas Negeri Surabaya
 
-GitHub:
+GitHub: https://github.com/feardaa
+
 
 ---
 
